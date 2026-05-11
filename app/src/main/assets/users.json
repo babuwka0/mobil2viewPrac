@@ -1,0 +1,8 @@
+[
+  {"name": "Аня", "phoneNumber": "111-22-33", "sex": "WOMAN"},
+  {"name": "Борис", "phoneNumber": "222-33-44", "sex": "MAN"},
+  {"name": "Петя", "phoneNumber": "123", "sex": "MAN"},
+  {"name": "Валя", "phoneNumber": "456", "sex": "WOMAN"},
+  {"name": "test", "phoneNumber": "@@@", "sex": "UNKNOWN"},
+  {"name": "Вася", "phoneNumber": "234", "sex": "MAN"}
+]

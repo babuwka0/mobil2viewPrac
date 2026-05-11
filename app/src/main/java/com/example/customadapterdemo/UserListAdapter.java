@@ -6,12 +6,13 @@ import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.ArrayAdapter;
 import android.widget.BaseAdapter;
 import android.widget.ImageView;
 import android.widget.TextView;
 
 import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Comparator;
 import java.util.Date;
 
 public class UserListAdapter extends BaseAdapter {
@@ -24,6 +25,30 @@ public class UserListAdapter extends BaseAdapter {
         this.users = users;
     }
 
+    public void sortByName() {
+        Collections.sort(users, new Comparator<User>() {
+            public int compare(User u1, User u2) {
+                return u1.name.compareTo(u2.name);
+            }
+        });
+        notifyDataSetChanged();
+    }
+    public void sortByPhoneNumber() {
+        Collections.sort(users, new Comparator<User>() {
+            public int compare(User u1, User u2) {
+                return u1.phoneNumber.compareTo(u2.phoneNumber);
+            }
+        });
+        notifyDataSetChanged();
+    }
+    public void sortBySex() {
+        Collections.sort(users, new Comparator<User>() {
+            public int compare(User u1, User u2) {
+                return u1.sex.compareTo(u2.sex);
+            }
+        });
+        notifyDataSetChanged();
+    }
     @Override
     public int getCount() {
         return users.size();
